@@ -7,7 +7,7 @@ if ! sudo -n true 2>/dev/null; then
     exit 1
 fi
 
-BACKUP="$HOME/backup/bind9"
+BACKUP="$HOME/pet-administration/bind9"
 
 # Detener el servicio
 sudo systemctl stop bind9
