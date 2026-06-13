@@ -1,0 +1,22 @@
+options {
+
+	directory "/var/cache/bind";
+
+	// Forward a servidores externos
+	forwarders {
+		1.1.1.1;
+	};
+
+	// Recursion para consultas a servidores externos
+	recursion yes;
+
+	// Interfaces
+	listen-on-v6 { any; };
+	listen-on { any; };
+
+	// Consultas
+	allow-query { any; };
+
+	// Politica
+	response-policy { zone "rpz.bloqueados"; };
+};

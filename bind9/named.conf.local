@@ -1,0 +1,7 @@
+//
+// Politica para bloquear dominios
+//
+zone "rpz.bloqueados" {
+	type master;
+	file "/etc/bind/zones/db.bloqueados";
+};

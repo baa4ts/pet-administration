@@ -1,0 +1,67 @@
+$TTL 60
+$ORIGIN rpz.bloqueados.
+@   IN SOA  localhost. admin.localhost. (
+                1          ; Serial
+                3600       ; Refresh
+                600        ; Retry
+                86400      ; Expire
+                60 )       ; Negative TTL
+
+@   IN NS   localhost.
+
+;
+; Lista de dominios bloqueados
+;
+
+*.ai			IN CNAME .
+
+chatgpt.com		IN CNAME .
+*.chatgpt.com		IN CNAME .
+openai.com		IN CNAME .
+*.openai.com		IN CNAME .
+anthropic.com		IN CNAME .
+*.anthropic.com		IN CNAME .
+claude.ai		IN CNAME .
+*.claude.ai		IN CNAME .
+grok.com		IN CNAME .
+*.grok.com		IN CNAME .
+gemini.google.com	IN CNAME .
+*.gemini.google.com	IN CNAME .
+deepseek.com		IN CNAME .
+*.deepseek.com		IN CNAME .
+x.ai			IN CNAME .
+*.x.ai			IN CNAME .
+mistral.ai		IN CNAME .
+*.mistral.ai		IN CNAME .
+perplexity.ai		IN CNAME .
+*.perplexity.ai		IN CNAME .
+poe.com			IN CNAME .
+*.poe.com		IN CNAME .
+typingmind.com		IN CNAME .
+*.typingmind.com	IN CNAME .
+openrouter.ai		IN CNAME .
+*.openrouter.ai		IN CNAME .
+lmsys.org		IN CNAME .
+*.lmsys.org		IN CNAME .
+cursor.com		IN CNAME .
+*.cursor.com		IN CNAME .
+v0.dev			IN CNAME .
+*.v0.dev		IN CNAME .
+lovable.dev		IN CNAME .
+*.lovable.dev		IN CNAME .
+bolt.new		IN CNAME .
+*.bolt.new		IN CNAME .
+stackblitz.com		IN CNAME .
+*.stackblitz.com	IN CNAME .
+n8n.io			IN CNAME .
+*.n8n.io		IN CNAME .
+relevanceai.com		IN CNAME .
+*.relevanceai.com	IN CNAME .
+elevenlabs.io		IN CNAME .
+*.elevenlabs.io		IN CNAME .
+gamma.app		IN CNAME .
+*.gamma.app		IN CNAME .
+notebooklm.google.com	IN CNAME .
+*.notebooklm.google.com IN CNAME .
+huggingface.co		IN CNAME .
+*.huggingface.co	IN CNAME .
